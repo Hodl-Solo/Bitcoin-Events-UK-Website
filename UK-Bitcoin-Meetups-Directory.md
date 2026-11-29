@@ -52,7 +52,7 @@ last_updated: 2026-10-22
 | Bury St Edmunds Bitcoin | Ad hoc | Various venues, Bury St Edmunds | Active | [Twitter](https://x.com/BSEBTC) · [Website](https://bsebtc.co.uk) | 52.2458,0.7125 |
 | Cambridge Bitcoin | Second Thursday · 19:00 | Cambridge | Paused | [Twitter](https://x.com/CambridgeBTC) · [Nostr](nostr:npub1cfuu8p6wqqkvepuhzcxj484qc8xvx55vjuj6fk6u4fneesknjjesz6uhv9) | 52.2053,0.1218 |
 | Cambs Bitcoin | Monthly | Cambridge | Paused | [Twitter](https://x.com/cambsbtc) | 52.2080,0.1190 |
-| Canterbury Bitcoin | Monthly · 19:00 | Millers Arms | Active | [Meetup](https://www.meetup.com/canterbury-bitcoin-meetup-group) | 51.2817,1.0780 |
+| Canterbury Bitcoin | Monthly · 19:00 | Two Sawyers, 58 Ivy Lane, Canterbury CT1 1TU | Active | [Meetup](https://www.meetup.com/canterbury-bitcoin-meetup-group) | 51.276967,1.085968 |
 | Bitcoin Surrey | Second Tuesday · 18:00-22:00 | The Castle, 5 Castle St, Farnham, GU9 7HR | Active | [Twitter](https://x.com/bitcoinsurrey) · [Telegram](https://t.me/bitcoinsurrey) | 51.2154,-0.7995 |
 | Portsmouth Bitcoin | Monthly | Panero Lounge | Active | [Twitter](https://x.com/btc_portsmouth) | 50.7848,-1.0892 |
 | Wiltshire Bitcoin | Monthly | Salisbury area | Active | [Twitter](https://x.com/WiltsBtc) · [Telegram](https://t.me/WiltshireBTC) | 51.0688,-1.7945 |
