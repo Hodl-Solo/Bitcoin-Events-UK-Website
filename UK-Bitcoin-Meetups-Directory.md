@@ -27,9 +27,9 @@ last_updated: 2026-10-22
 
 | Name | Day/Schedule | Venue | Status | Links | Map |
 |---|---|---|---|---|---|
-| Battersea Bitcoiners | Monthly · 18:30 | Little Bianca, SW11 6QZ (Bitcoin accepted) | Active | [Website](https://batterseabitcoiners.co.uk/) | 51.4648,-0.1666 |
+| Battersea Bitcoiners | Monthly · 18:30 | Little Bianca, SW11 6QZ (Bitcoin accepted) | Active | [Website](https://batterseabitcoiners.co.uk/) · [Nostr](nostr:npub1zgy6k5c8qdw3zjvhwf6gjyqcpsdq7jgd8lndsjzpfvtfqykkj65smuswzn) | 51.4648,-0.1666 |
 | Cyphermunk House | Weekly · 18:30 | - | Active | [Website](https://www.cyphermunkhouse.com/) · [Twitter](https://x.com/CyphermunkHouse) · [Nostr](nostr:npub1hvqhft3p5m9vrg9fez62cm4lmftvu5tqtsc4kxpyju9uya0hywdq3ny4jq) | 51.5219,-0.1178 |
-| Bitcoin Walk London | Saturdays · 11:00 | Hyde Park | Active | [Website](https://bitcoinwalk.org/london/) | 51.5073,-0.1657 |
+| Bitcoin Walk London | Saturdays · 11:00 | Hyde Park | Active | [Website](https://bitcoinwalk.org/london/) · [Nostr](nostr:npub1fwjs03fsya8z0xdp6fwjgyvn0cr68gup3x6nv2gw7efj2x75y4wsf0h7aa) | 51.5073,-0.1657 |
 | City & Financial Bitcoiners | Quarterly · 17:30 | BRIX LDN | Active | [Eventbrite](https://www.eventbrite.co.uk/e/city-and-financial-bitcoiners-february-meetup-tickets-1980540528034) | 51.5036,-0.0967 |
 | Faith and Bitcoin | Monthly | St George the Martyr Church, Holborn | Active | [Twitter](https://x.com/faithandbitcoin) · [Telegram](https://t.me/FaithandBitcoin) | 51.5208,-0.1211 |
 | Women of Bitcoin UK | Quarterly | London | Active | [Twitter](https://x.com/BitcoinWomen21) · [Telegram](https://t.me/WomenofBitcoinUK) | 51.5074,-0.1278 |
@@ -42,14 +42,14 @@ last_updated: 2026-10-22
 
 | Name | Day/Schedule | Venue | Status | Links | Map |
 |---|---|---|---|---|---|
-| Brighton Bitcoin | Last Wednesday · 20:00 | Indian Summer (Bitcoin accepted) | Active | [Telegram](https://t.me/brighton_btc) · [Twitter](https://x.com/brighton_btc) | 50.8196,-0.1380 |
+| Brighton Bitcoin | Last Wednesday · 20:00 | Indian Summer (Bitcoin accepted) | Active | [Telegram](https://t.me/brighton_btc) · [Twitter](https://x.com/brighton_btc) · [Nostr](nostr:npub1qqqqqqqllnxqptpfvzcetr2rpn0jc7ghxcr9e47cmcdk9unl3fnqspe3v8) | 50.8196,-0.1380 |
 | Bitcoin Beach Bournemouth | Third Thursday · 19:30 (1-2-1 from 18:30) | Chaplins Cellar Bar (Bitcoin accepted) | Active | [Twitter](https://x.com/BtcBeachBmouth) · [Telegram](https://t.me/+vNXGbIGBTcxjMmRk) | 50.7278,-1.8408 |
 | Berkshire Bitcoiners | Monthly · 19:00 | The Volunteer, Theale | Active | [Twitter](https://x.com/bitcoinshire) · [Telegram](https://t.me/berkshirebitcoiners) · [Nostr](nostr:npub1l6mrna9fkchzpl82aa23ruus9z8wtgnqdv7pyjkezd85wgk7vg9s752fka) | 51.4366,-1.0758 |
-| Bitcoin Essex | Quarterly · 19:00 | Ye Olde Smack, Southend-on-Sea, SS9 2EN | Active | [Twitter](https://x.com/aaronofessex) · [Satlantis](https://www.satlantis.io/c/1000145/bitcoin-essex-meetup?returnTo=%2Fp%2Fnpub1ztzpz9xepmxsry7jqdhjc32dh5wtktpnn9kjq5eupdwdq06gdn6s0d7zxv%23calendars) | 51.5418,0.6517 |
+| Bitcoin Essex | Quarterly · 19:00 | Ye Olde Smack, Southend-on-Sea, SS9 2EN | Active | [Twitter](https://x.com/aaronofessex) · [Satlantis](https://www.satlantis.io/c/1000145/bitcoin-essex-meetup?returnTo=%2Fp%2Fnpub1c39tdmht8g896hyd3t5z47ksuwtmm77fyqxhmr7rac22d85lwsxqzk2lhm%23calendars) | 51.5418,0.6517 |
 | Chilterns Bitcoin Hub | Monthly · 19:00 | Various venues | Paused | [Website](https://www.chilternsbitcoinhub.co.uk/) · [Telegram](https://t.me/ChilternsBTC) | 51.6287,-0.7482 |
 | St Albans Bitcoin | Dates announced · 19:00 | The Beehive, St Albans | Active | [Telegram](https://t.me/+5NA9JmGSfvtkODE0) | 51.7496,-0.3359 |
-| Kent Bitcoin | Monthly | Various venues | Paused | [Website](http://kentbitcoin.com) · [Nostr](nostr:npub1mmp6r97caxqc6n749kkek820efry78xzrs5pe4vlxazup75zwzfslgc9xh) | 51.2724,0.5227 |
-| Bury St Edmunds Bitcoin | Ad hoc | Various venues, Bury St Edmunds | Active | [Twitter](https://x.com/BSEBTC) · [Website](https://bsebtc.co.uk) | 52.2458,0.7125 |
+| Kent Bitcoin | Monthly | Various venues | Paused | [Website](http://kentbitcoin.com) · [Twitter](https://x.com/kentbitcoin) · [Nostr](nostr:npub1mmp6r97caxqc6n749kkek820efry78xzrs5pe4vlxazup75zwzfslgc9xh) | 51.2724,0.5227 |
+| Bury St Edmunds Bitcoin | Ad hoc | Various venues, Bury St Edmunds | Active | [Twitter](https://x.com/BSEBTC) · [Website](https://bsebtc.co.uk) · [Nostr](nostr:npub1t9ps7tplaxwuhukq2p266qvvu9cqszgdc8gcd5s0f0t4xfwcsf0s0qxy9g) | 52.2458,0.7125 |
 | Cambridge Bitcoin | Second Thursday · 19:00 | Cambridge | Paused | [Twitter](https://x.com/CambridgeBTC) · [Nostr](nostr:npub1cfuu8p6wqqkvepuhzcxj484qc8xvx55vjuj6fk6u4fneesknjjesz6uhv9) | 52.2053,0.1218 |
 | Cambs Bitcoin | Monthly | Cambridge | Paused | [Twitter](https://x.com/cambsbtc) | 52.2080,0.1190 |
 | Canterbury Bitcoin | Monthly · 19:00 | Two Sawyers, 58 Ivy Lane, Canterbury CT1 1TU | Active | [Meetup](https://www.meetup.com/canterbury-bitcoin-meetup-group) | 51.276967,1.085968 |
@@ -69,7 +69,7 @@ last_updated: 2026-10-22
 | Bitcoin Nottingham | Monthly · 18:30 | O'Connors Irish Bar, 33 Central Avenue, West Bridgford, Nottingham NG2 5GQ | Active | [Website](https://bitcoinnottingham.org/notts-bitcoin-meetups/) · [Twitter](https://x.com/NottmBitcoin) · [Nostr](nostr:npub1w4as69ddnfr8x5lul5nqzz9pf45073p4cdgdvlhcmzn8jk7szrdqlgzqm5) | 52.931657,-1.126167 |
 | Shropshire Bitcoiners | Third Wednesday · 19:00 | Admiral Benbow, Shrewsbury SY1 1NF | Active | [Twitter](https://x.com/shropsbitcoin) · [Nostr](nostr:npub1u445qrpas8y58szt2unzu7wsvgsfg0llgf7y6sjz7pn76967mn5snh6mul) | 52.706988,-2.755691 |
 | Lincs Bitcoin | Third Monday · 19:30 | Treaty of Commerce, Lincoln | Active | [Twitter](https://x.com/lincsbitcoin) · [Website](https://lincsbitcoin.com) - [Nostr](nostr:npub149yj20k9l2f23rzs4sp3qluuxxw86v4faumpaqk8k5f4zgqye54qc200n5) | 53.2263,-0.5407 |
-| Northamptonshire Bitcoin Network | Monthly · 19:30 | Various venues | Active | [Website](http://northantsbitcoin.com) · [Twitter](https://x.com/BTCNorthants) · [Nostr](nostr:npub1d6cnmzg9m4kpfxxnzvcgljg4jwk09tu2et3e72yx6ddgrkgmm7sj4jpwn) | 52.2405,-0.9027 |
+| Northamptonshire Bitcoin Network | Monthly · 19:30 | Various venues | Active | [Website](http://northantsbitcoin.com) · [Twitter](https://x.com/BTCNorthants) · [Nostr](nostr:npub1d6cnmzg9m4kpfxxnzvcgljg4jwk09tu2xet3e72yx6ddgrkgmm7sj4jpwn) | 52.2405,-0.9027 |
 | Leamington Spa Bitcoin | Last Wednesday · 19:00 | The Star & Garter | Active | [Twitter](https://x.com/leambitcoin) · [Telegram](https://t.me/leambitcoin) | 52.2926,-1.5352 |
 | Leicester Bitcoin Network | Monthly | Various venues | Remove | [Twitter](https://x.com/leicester_btc) · [Telegram](https://t.me/LeicesterBitcoin) | 52.6369,-1.1398 |
 | Sutton Coldfield Bitcoin | Monthly | Sutton Coldfield | Remove | [Telegram](https://t.me/SuttonColdBTC) · [Twitter](https://x.com/BitcoinBoomer12) · [Nostr](nostr:npub1xmrl750a2deqehyu4zr8g6a75vwmgssdlcpx22gznp5vukuw48zs3c7yn6) | 52.5704,-1.8240 |
@@ -97,7 +97,7 @@ last_updated: 2026-10-22
 
 | Name | Day/Schedule | Venue | Status | Links | Map |
 |---|---|---|---|---|---|
-| Bitcoin Walk Edinburgh | Saturday · 12:00 | Arthur's Seat | Paused | [Website](https://bitcoinwalk.org/) · [Twitter](https://x.com/bitcoinwalkorg) · [Telegram](https://t.me/+Av2MVsJqA802NzQ0) · [Nostr](nostr:npub1lqhpnuk64s35gaqr6hun7uwlxrhw3v7ys4wn32st33w58akskxfssclwed) | 55.9441,-3.1618 |
+| Bitcoin Walk Edinburgh | Saturday · 12:00 | Arthur's Seat | Paused | [Website](https://bitcoinwalk.org/) · [Twitter](https://x.com/bitcoinwalkorg) · [Telegram](https://t.me/+Av2MVsJqA802NzQ0) · [Nostr](nostr:npub1wkmt3nrekxphxwvq5ragjaxdgkgnhzzmf34w7ryl56dn2ug5gdkqasfzx7) | 55.9441,-3.1618 |
 | Bitcoin Edinburgh | Monthly | Edinburgh | Active | [Website](https://bitcoinedinburgh.com) · [Twitter](https://x.com/BTCedinburgh) · [Telegram](https://t.co/5chDMKtuV4) · [Nostr](nostr:npub1lqhpnuk64s35gaqr6hun7uwlxrhw3v7ys4wn32st33w58akskxfssclwed) | 55.9533,-3.1883 |
 | Bitcoin Glasgow | Second Wednesday · 18:00 | The Piper Bar | Active | [Twitter](https://x.com/glasgowbitcoin) · [Telegram](https://t.me/+WTZQBjGXdME0MmJk) | 55.8612,-4.2501 |
 | Glasgow Bitcoin Group | Third Wednesday · 18:00 | Hope & Vincent, 140 St Vincent St, Glasgow G2 5LA (the Snug) | Active | [Twitter](https://x.com/glasgow_bitcoin) · [Telegram](https://t.me/+bx0VvoucPIpjNTY0) · [Meetup](https://meetu.ps/c/3zlZY/v822r/a) | 55.8619,-4.2586 |
