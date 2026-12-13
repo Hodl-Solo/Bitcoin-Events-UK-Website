@@ -2,6 +2,16 @@ const $=(s,r=document)=>r.querySelector(s);
 const $$=(s,r=document)=>[...r.querySelectorAll(s)];
 let meetups=[],activeRegion='all',query='',mapInstance=null;
 
+function listedFrom(schedule){
+  const months={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+  const found=schedule.match(/\bfrom\s+(\d{1,2})(?:st|nd|rd|th)?\s+((?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*)\s+(\d{4})\b/);
+  if(!found)return null;
+  const day=Number(found[1]),month=months[found[2].slice(0,3)],year=Number(found[3]);
+  const date=new Date(year,month,day);
+  if(date.getFullYear()!==year||date.getMonth()!==month||date.getDate()!==day)return null;
+  return date;
+}
+
 function ordinalWeekdayDate(schedule){
   const now=new Date(),y=now.getFullYear(),m=now.getMonth();
   const weekdays={sunday:0,monday:1,tuesday:2,wednesday:3,thursday:4,friday:5,saturday:6};
@@ -22,8 +32,18 @@ function ordinalWeekdayDate(schedule){
     if(dayMatch)return new Date(year,month,Number(dayMatch[1]));
     return null;
   }
+  const today=new Date(y,m,now.getDate());
   let d=calc(y,m);
-  if(d&&d<new Date(now.getFullYear(),now.getMonth(),now.getDate()))d=calc(y,m+1);
+  if(d&&d<today)d=calc(y,m+1);
+  const from=listedFrom(clean);
+  if(from){
+    let i=0;
+    while(d&&d<from&&i<36){
+      d=calc(d.getFullYear(),d.getMonth()+1);
+      i++;
+    }
+    if(d&&d<from)return null;
+  }
   return d;
 }
 
