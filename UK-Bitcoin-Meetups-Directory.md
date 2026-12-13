@@ -71,6 +71,7 @@ last_updated: 2026-10-22
 | Lincs Bitcoin | Third Monday · 19:30 | Treaty of Commerce, Lincoln | Active | [Twitter](https://x.com/lincsbitcoin) · [Website](https://lincsbitcoin.com) - [Nostr](nostr:npub149yj20k9l2f23rzs4sp3qluuxxw86v4faumpaqk8k5f4zgqye54qc200n5) | 53.2263,-0.5407 |
 | Northamptonshire Bitcoin Network | Monthly · 19:30 | Various venues | Active | [Website](http://northantsbitcoin.com) · [Twitter](https://x.com/BTCNorthants) · [Nostr](nostr:npub1d6cnmzg9m4kpfxxnzvcgljg4jwk09tu2xet3e72yx6ddgrkgmm7sj4jpwn) | 52.2405,-0.9027 |
 | Leamington Spa Bitcoin | Last Wednesday · 19:00 | The Star & Garter | Active | [Twitter](https://x.com/leambitcoin) · [Telegram](https://t.me/leambitcoin) | 52.2926,-1.5352 |
+| Coventry Bitcoin Meetup | Meet friendly, like-minded local Bitcoiners for a relaxed evening of good conversation at The Sovereign on Charter Avenue. Every second Monday at 7pm — all welcome, from the curious to the committed. Just real people, cold pints, and Bitcoin talk. | The Sovereign, Charter Avenue, Coventry | Active | [Signal](https://signal.group/#CjQKIBd-BuQo9ZY7mK2gTIM1WsXzfA4Ei5OGyyBOF0j5gtprEhBhn_r64EhMZaEozrVg1RYK) · [Nostr](nostr:npub1cvmeetv0veyecauu8ltju2f3e0yg9tahd7y0aqpxe5x4kfptw5uqplm40r) | 52.392957,-1.572154 |
 | Leicester Bitcoin Network | Monthly | Various venues | Remove | [Twitter](https://x.com/leicester_btc) · [Telegram](https://t.me/LeicesterBitcoin) | 52.6369,-1.1398 |
 | Sutton Coldfield Bitcoin | Monthly | Sutton Coldfield | Remove | [Telegram](https://t.me/SuttonColdBTC) · [Twitter](https://x.com/BitcoinBoomer12) · [Nostr](nostr:npub1xmrl750a2deqehyu4zr8g6a75vwmgssdlcpx22gznp5vukuw48zs3c7yn6) | 52.5704,-1.8240 |
 | BTC Gloucestershire | Monthly | The Tall Ship pub | Active | [Twitter](https://x.com/BTCGlos) · [Telegram](https://t.me/btcGlos) | 51.8648,-2.2486 |
@@ -148,8 +149,8 @@ last_updated: 2026-10-22
 
 ## Notes
 
-- Total listings: 57
-- Active: 44
+- Total listings: 58
+- Active: 45
 - Paused: 13
 - Map coordinates are approximate where a meetup uses rotating or unspecified venues.
 - Last synced from the live website: 2026-09-10
