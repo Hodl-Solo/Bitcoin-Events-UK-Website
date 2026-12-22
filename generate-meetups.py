@@ -27,6 +27,7 @@ LOGO_BY_NAME = {
     'City & Financial Bitcoiners': 'assets/meetup-logos/city-financial-bitcoiners.webp',
     'Cyphermunk House': 'assets/meetup-logos/cyphermunk-house.webp',
     'Leamington Spa Bitcoin': 'assets/meetup-logos/leamington-spa-bitcoin.jpg',
+    'Coventry Bitcoin Meetup': 'assets/meetup-logos/coventry-bitcoin-meetup.jpg',
     'Northamptonshire Bitcoin Network': 'assets/meetup-logos/northamptonshire-bitcoin-network.webp',
     'Bitcoin Surrey': 'assets/meetup-logos/surrey-bitcoin.jpg',
     'Sutton Coldfield Bitcoin': 'assets/meetup-logos/sutton-coldfield-bitcoin.webp',
