@@ -57,7 +57,7 @@ last_updated: 2026-10-22
 | Portsmouth Bitcoin | Monthly | Panero Lounge | Active | [Twitter](https://x.com/btc_portsmouth) | 50.7848,-1.0892 |
 | Wiltshire Bitcoin | Monthly | Salisbury area | Active | [Twitter](https://x.com/WiltsBtc) · [Telegram](https://t.me/WiltshireBTC) | 51.0688,-1.7945 |
 | Southampton Satoshi Society | Monthly | Southampton | Active | [Twitter](https://x.com/SatsSociety) · [Telegram](https://t.me/TheSatoshiSociety) · [Nostr](nostr:npub1t8k7fql0s4ced2nvkndg0gvax0yxnww6tu4yph7cwm92k305umcqgwuc36) | 50.9097,-1.4044 |
-| Bitcoin Bristol Beer Social | 21st of month | Rotating venues | Active | [Twitter](https://x.com/BitcoinBRS) · [Nostr](npub103a6vk43crw497dlaptwfmhctxqu22mwepshjcvvp29fzwrhtx4q675n6p) | 51.4545,-2.5879 |
+| Bitcoin Bristol Beer Social | 21st of month | Rotating venues | Active | [Twitter](https://x.com/BitcoinBRS) · [Nostr](nostr:npub103a6vk43crw497dlaptwfmhctxqu22mwepshjcvvp29fzwrhtx4q675n6p) | 51.4545,-2.5879 |
 
 ---
 
