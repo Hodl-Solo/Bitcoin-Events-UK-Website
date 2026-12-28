@@ -130,6 +130,7 @@ last_updated: 2026-10-22
 | Name | Day/Schedule | Venue | Status | Links | Map |
 |---|---|---|---|---|---|
 | Dublin Bitcoiners | Second Saturday · 19:00 | The International Bar / Palace Bar | Paused | [Twitter](https://x.com/dairebtc) · [Nostr](nostr:npub1vhkkpayerx8vuyp36l6y4w07753xr6efgw8w3a4jg4kz0t4d2kqqd7cvxj) | 53.3450,-6.2640 |
+| Galway Bitcoin | Last Sunday · 18:00 | Glynns Bar, Dublin Rd, Oranmore, Co. Galway, H91 PK73 | Active | [Twitter](https://x.com/GBTCMeetup) · [Telegram](https://t.me/Irishbitcoincommunity) | 53.2685,-8.9277 |
 | Limerick Bitcoin | Monthly | Limerick | Paused | [Twitter](https://x.com/LimerickBitcoin) · [Telegram](https://t.me/LimerickBitcoin) | 52.6638,-8.6267 |
 | Bitcoin Hideaway | - | County Offaly | Remove | [Website](http://bitcoinhideaway.com) · [Twitter](https://x.com/bitcoinhideaway) · [Telegram](https://t.me/cultof21) | 53.2734,-7.4889 |
 | North West Bitcoin Hub | - | County Derry/Tyrone/Donegal | Paused | [Twitter](https://x.com/nw_bitcoinhub) | 54.8274,-7.4633 |
@@ -148,8 +149,8 @@ last_updated: 2026-10-22
 
 ## Notes
 
-- Total listings: 57
-- Active: 44
+- Total listings: 58
+- Active: 45
 - Paused: 13
 - Map coordinates are approximate where a meetup uses rotating or unspecified venues.
 - Last synced from the live website: 2026-09-10
