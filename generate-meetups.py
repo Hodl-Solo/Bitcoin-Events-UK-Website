@@ -74,6 +74,7 @@ LOGO_BY_NAME = {
     'St Albans Bitcoin': 'assets/meetup-logos/stalbans-bitcoin.jpg',
     'Cardiff Bitcoin': 'assets/meetup-logos/cardiff-bitcoin.jpg',
     'Dublin Bitcoiners': 'assets/meetup-logos/dublin-bitcoin.jpg',
+    'Galway Bitcoin': 'assets/meetup-logos/galway-bitcoin.jpg',
     'Bitcoin Hideaway': 'assets/meetup-logos/hideaway-bitcoin.jpg',
     'IOM Bitcoin Community': 'assets/meetup-logos/isle-of-man-bitcoin.jpg',
     'Leicester Bitcoin Network': 'assets/meetup-logos/leicester-bitcoin.png',
